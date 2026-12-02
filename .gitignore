@@ -1,0 +1,25 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code settings
+.vscode/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Sensitive information
+.env
+.env.*
+*.key
+*.pem
+
+# Generated security reports
+reports/*.csv
+
+# Ignore logs except the simulated sample
+*.log
+!logs/auth.log
